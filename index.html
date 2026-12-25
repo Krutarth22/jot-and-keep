@@ -5,6 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="A one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.">
+<link rel="canonical" href="https://krutarth22.github.io/jot-and-keep/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jot &amp; Keep">
+<meta property="og:title" content="Jot &amp; Keep — The small things are the first to go.">
+<meta property="og:description" content="A one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.">
+<meta property="og:url" content="https://krutarth22.github.io/jot-and-keep/">
+<meta property="og:image" content="https://krutarth22.github.io/jot-and-keep/share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The small things are the first to go. A warm glass jar holding small folded notes and two polaroid photos.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jot &amp; Keep — The small things are the first to go.">
+<meta name="twitter:description" content="A one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.">
+<meta name="twitter:image" content="https://krutarth22.github.io/jot-and-keep/share.png">
+<meta name="twitter:image:alt" content="The small things are the first to go. A warm glass jar holding small folded notes and two polaroid photos.">
+<!--
+  Launch day: uncomment the line below and replace YOUR_APP_ID with the real
+  numeric App Store ID from App Store Connect (Apps -> Jot & Keep -> App Information).
+  <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID">
+-->
 <title>Jot &amp; Keep — a one-line gratitude journal</title>
 <style>
   :root {
@@ -247,12 +268,96 @@
   }
   .shot {
     display: block;
-    width: min(330px, 80%);
+    width: min(330px, 100%);
+    max-width: 100%;
     height: auto;
-    margin: 36px auto 0;
+    margin: 28px auto 0;
     border: 1px solid var(--rule);
     border-radius: 34px;
     box-shadow: 0 10px 30px var(--shadow);
+  }
+
+  .hero-media {
+    margin: 36px auto 0;
+    width: min(330px, 100%);
+  }
+
+  .hero-frame {
+    overflow: hidden;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 34px;
+    box-shadow: 0 10px 30px var(--shadow);
+  }
+
+  .hero-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 330 / 717;
+    object-fit: cover;
+    background: var(--paper);
+    border: 0;
+  }
+
+  .media-caption {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.45;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .cta-row {
+    margin: 22px 0 0;
+  }
+
+  .coming-soon {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+
+  .cta-button {
+    display: inline-block;
+    max-width: 100%;
+    padding: 12px 22px;
+    background: var(--oxblood-deep);
+    color: var(--paper);
+    border: 1px solid var(--oxblood-deep);
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+    text-align: center;
+  }
+
+  .cta-button:hover {
+    background: var(--oxblood);
+    border-color: var(--oxblood);
+    color: var(--paper);
+  }
+
+  .cta-button:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .cta-button {
+      background: var(--oxblood);
+      border-color: var(--oxblood);
+      color: var(--bone-deep);
+    }
+
+    .cta-button:hover {
+      background: var(--oxblood-deep);
+      border-color: var(--oxblood-deep);
+      color: var(--bone-deep);
+    }
   }
 </style>
 </head>
@@ -263,16 +368,68 @@
   <p class="eyebrow">Jot &amp; Keep</p>
   <h1>The small things are the first to go.</h1>
   <p class="lede">Jot &amp; Keep is a one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.</p>
+  <div class="cta-row">
+    <p class="coming-soon">Coming soon to the App Store.</p>
+    <!--
+      Launch day: remove the "Coming soon" paragraph above, uncomment the link
+      below, and replace the href with your real App Store campaign link
+      (for example, the site-home link from App Store Connect Analytics).
+      <a class="cta-button" href="https://apps.apple.com/app/apple-store/idYOUR_APP_ID?pt=YOUR_PROVIDER_TOKEN&amp;ct=site-home&amp;mt=8">Download for iPhone</a>
+    -->
+  </div>
 </header>
 
 <main>
-<img class="shot" src="jar.png" width="330" height="717" alt="The Jot &amp; Keep home screen: a glass jar holding 280 small folded notes, above today’s question.">
+<figure class="hero-media">
+  <div class="hero-frame">
+    <video
+      class="hero-video"
+      src="shake.mp4"
+      poster="shake-poster.jpg"
+      width="330"
+      height="717"
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      aria-label="Short demonstration of Jot &amp; Keep: a phone shakes and an older memory card rises out of the glass jar."
+    >
+      <img class="shot" src="jar.png" width="330" height="717" alt="The Jot &amp; Keep home screen: a glass jar holding 280 small folded notes, above today’s question.">
+      <p class="media-caption">Your browser cannot play this video. Jot &amp; Keep holds your notes in a glass jar and brings an older one back when you shake your phone.</p>
+    </video>
+  </div>
+  <figcaption class="media-caption">One shake, and a memory comes back.</figcaption>
+</figure>
+<script>
+  // Plays silently on its own, unless the visitor has asked for less motion.
+  // The controls only appear if it cannot play by itself. A tap, Space or Enter pauses it.
+  (function () {
+    var video = document.querySelector(".hero-video");
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { video.controls = true; return; }
+    function toggle() { if (video.paused) { video.play(); } else { video.pause(); } }
+    video.play().then(function () {
+      video.tabIndex = 0;
+      video.addEventListener("click", toggle);
+      video.addEventListener("keydown", function (event) {
+        if (event.key === " " || event.key === "Enter") { event.preventDefault(); toggle(); }
+      });
+    }).catch(function () { video.controls = true; });
+  })();
+</script>
+
 <h2>One line is enough</h2>
 <p>A question waits above the page if you want it. Add a photo or a mood, or just a few words. If you miss a day, nothing happens. There are no streaks.</p>
+<img class="shot" src="jar.png" width="330" height="717" alt="The Jot &amp; Keep home screen: a glass jar holding 280 small folded notes, above today’s question.">
+
 <h2>Shake it. Something comes back.</h2>
 <p>On a harder day, shake your phone and the jar gives you one of your own moments, with the day it happened.</p>
+
 <h2>Your month becomes a book</h2>
-<p>Your moments and photos are laid out as a small scrapbook. The first pages are free to read.</p>
+<p>Your moments and photos are laid out as a small scrapbook. The cover and first three pages are free to read, along with a small first book at seven moments. You can share any page you can open as an image.</p>
+
+<h2>Give someone a few of yours</h2>
+<p>Choose a handful of moments, add an optional note or photos, and send them as a file through Messages, AirDrop or Mail. It goes straight to them, never to us. They open it in the free iPhone app, read every moment first, and choose whether to keep them in their own jar.</p>
+
 <h2>Private by default</h2>
 <p>No account, no ads and no tracking. Your moments stay on your phone, or in your own iCloud if you choose Jot &amp; Keep Plus.</p>
 </main>
