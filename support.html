@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Help with Jot &amp; Keep, a one-line gratitude journal for iPhone.">
+<title>Support — Jot &amp; Keep</title>
+<style>
+  :root {
+    --bone: #fbf6ed;
+    --bone-deep: #f3ebde;
+    --paper: #fffdf8;
+    --ink: #251f1b;
+    --muted: #64584d;
+    --oxblood: #963e2f;
+    --oxblood-deep: #65261d;
+    --rule: #e0d3c1;
+    --soft: #edd9cb;
+    --focus: #1f5f8b;
+    --shadow: rgba(101, 38, 29, 0.08);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bone: #221c18;
+      --bone-deep: #1a1512;
+      --paper: #2a2320;
+      --ink: #f4ece0;
+      --muted: #c9bcac;
+      --oxblood: #e6a58f;
+      --oxblood-deep: #f0c0af;
+      --rule: #493d35;
+      --soft: #4a322a;
+      --focus: #9ec8e6;
+      --shadow: rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    background: var(--bone-deep);
+  }
+
+  body {
+    margin: 0;
+    padding: 0 20px 80px;
+    background:
+      linear-gradient(180deg, var(--bone) 0%, var(--bone-deep) 100%);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  header {
+    padding: 56px 0 28px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .eyebrow {
+    margin: 0 0 14px;
+    color: var(--oxblood);
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: ui-serif, Georgia, "Times New Roman", Times, serif;
+    color: var(--ink);
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 7vw, 2.7rem);
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+  }
+
+  h2 {
+    margin: 44px 0 12px;
+    font-size: clamp(1.35rem, 4.4vw, 1.6rem);
+    line-height: 1.25;
+  }
+
+  h3 {
+    margin: 28px 0 8px;
+    font-size: 1.1rem;
+    line-height: 1.3;
+  }
+
+  p {
+    margin: 0 0 16px;
+  }
+
+  .lede {
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.05rem;
+  }
+
+  .dates {
+    margin: 18px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .summary {
+    margin: 32px 0 0;
+    padding: 22px 24px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--oxblood);
+    border-radius: 4px 14px 14px 4px;
+    box-shadow: 0 10px 30px var(--shadow);
+  }
+
+  .summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  .summary strong {
+    color: var(--oxblood-deep);
+  }
+
+  ul {
+    margin: 0 0 18px;
+    padding-left: 1.2em;
+  }
+
+  li {
+    margin: 0 0 8px;
+    padding-left: 0.2em;
+  }
+
+  li::marker {
+    color: var(--oxblood);
+  }
+
+  a {
+    color: var(--oxblood-deep);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+
+  a:hover {
+    color: var(--oxblood);
+  }
+
+  a:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  .never {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px 18px;
+    margin: 18px 0 22px;
+    padding: 20px 22px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    list-style: none;
+  }
+
+  .never li {
+    margin: 0;
+    padding: 0 0 0 22px;
+    position: relative;
+  }
+
+  .never li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.72em;
+    width: 8px;
+    height: 1px;
+    background: var(--oxblood);
+  }
+
+  .note {
+    margin: 20px 0;
+    padding: 16px 18px;
+    background: var(--soft);
+    border-radius: 12px;
+  }
+
+  .note p {
+    margin: 0;
+    font-size: 0.96rem;
+  }
+
+  footer {
+    margin-top: 52px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  footer p {
+    margin: 0 0 8px;
+  }
+
+  .contact {
+    font-size: 1.02rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      scroll-behavior: auto;
+    }
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      color: #000;
+      padding: 0;
+    }
+    .summary,
+    .never,
+    .note {
+      box-shadow: none;
+      border-color: #999;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <p class="eyebrow">Jot &amp; Keep</p>
+  <h1>Support</h1>
+  <p class="lede">Quick answers first. If yours isn’t here, write to us.</p>
+</header>
+
+<main>
+<div class="summary">
+  <p><strong>Email</strong> <a href="mailto:krutarthmajithia1993@gmail.com">krutarthmajithia1993@gmail.com</a></p>
+  <p>We aim to reply within five working days. It helps to include your iPhone model, your iOS version and the app version shown at the bottom of Settings. Please don’t send private moments or backup files.</p>
+</div>
+<h3>I bought Jot &amp; Keep Plus or a skin and it isn’t showing</h3>
+<p>Open Settings in the app and tap <strong>Restore Purchases</strong>. Make sure your iPhone is signed in to the same Apple Account you bought it with. You are never charged twice for the same purchase.</p>
+<h3>How do I get a refund?</h3>
+<p>Apple handles all payments and refunds. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h3>My moments aren’t syncing between iPhones</h3>
+<p>iCloud sync is part of Jot &amp; Keep Plus. Both iPhones need to be signed in to the same iCloud account and have Plus restored. After unlocking Plus, close the app fully and open it again once. The first sync can take a few minutes on Wi-Fi.</p>
+<h3>How do I move my jar to a new iPhone?</h3>
+<p>Without Plus: on the old phone, open Settings, then <strong>Back up everything</strong>, and save the file to iCloud Drive or send it to yourself. On the new phone, choose <strong>Restore from a backup</strong>. Restoring only adds moments. It never replaces or deletes any.</p>
+<h3>I deleted a moment by mistake</h3>
+<p>There is a five-second Undo right after you delete. After that, it can only come back from a backup you made earlier, using <strong>Restore from a backup</strong>. We never have a copy.</p>
+<h3>My reminders aren’t arriving</h3>
+<p>Check that a reminder is on in the app’s Settings, then check iPhone Settings, Notifications, Jot &amp; Keep. A set-time reminder skips any day you have already kept a moment.</p>
+<h3>How do I add a widget?</h3>
+<p>For the Home Screen, touch and hold an empty space, tap Edit, then Add Widget, and search for Jot &amp; Keep. For the Lock Screen, touch and hold it, tap Customize, then Lock Screen, and tap the widget area. If the widget looks out of date, open the app once.</p>
+<h3>Why won’t shaking bring anything back?</h3>
+<p>Moments you wrote today rest until tomorrow, so there may be nothing to pull yet. Moments marked “Don’t pull this one out” also stay put. You can tap <strong>Surprise me</strong> instead of shaking.</p>
+<h3>Someone sent me a gift file. How do I open it?</h3>
+<p>Install Jot &amp; Keep, then tap the .jotgift file in Messages, Mail or Files. You can read every moment before anything is added to your jar.</p>
+<h3>What is free, and what is Plus?</h3>
+<p>Saving moments, shaking them out, reminders, widgets, backups, gifts and your first eight photos are free. Jot &amp; Keep Plus is a one-time purchase that adds unlimited photos, iCloud sync, more jars, full scrapbooks with export, memories in the widget, extra share designs and all 12 jar skins. There is no subscription.</p>
+<h3>How do I delete all my data?</h3>
+<p>Delete the app to remove everything on that iPhone. If you used iCloud sync, also remove Jot &amp; Keep’s data in iPhone Settings, under your name, iCloud, and then Storage.</p>
+</main>
+
+<footer>
+  <p><a href="index.html">Jot &amp; Keep</a> · <a href="privacy.html">Privacy Policy</a></p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Privacy policy for Jot &amp; Keep, a private daily gratitude app for iPhone.">
+<title>Privacy Policy — Jot &amp; Keep</title>
+<style>
+  :root {
+    --bone: #fbf6ed;
+    --bone-deep: #f3ebde;
+    --paper: #fffdf8;
+    --ink: #251f1b;
+    --muted: #64584d;
+    --oxblood: #963e2f;
+    --oxblood-deep: #65261d;
+    --rule: #e0d3c1;
+    --soft: #edd9cb;
+    --focus: #1f5f8b;
+    --shadow: rgba(101, 38, 29, 0.08);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bone: #221c18;
+      --bone-deep: #1a1512;
+      --paper: #2a2320;
+      --ink: #f4ece0;
+      --muted: #c9bcac;
+      --oxblood: #e6a58f;
+      --oxblood-deep: #f0c0af;
+      --rule: #493d35;
+      --soft: #4a322a;
+      --focus: #9ec8e6;
+      --shadow: rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    background: var(--bone-deep);
+  }
+
+  body {
+    margin: 0;
+    padding: 0 20px 80px;
+    background:
+      linear-gradient(180deg, var(--bone) 0%, var(--bone-deep) 100%);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  header {
+    padding: 56px 0 28px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .eyebrow {
+    margin: 0 0 14px;
+    color: var(--oxblood);
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: ui-serif, Georgia, "Times New Roman", Times, serif;
+    color: var(--ink);
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 7vw, 2.7rem);
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+  }
+
+  h2 {
+    margin: 44px 0 12px;
+    font-size: clamp(1.35rem, 4.4vw, 1.6rem);
+    line-height: 1.25;
+  }
+
+  h3 {
+    margin: 28px 0 8px;
+    font-size: 1.1rem;
+    line-height: 1.3;
+  }
+
+  p {
+    margin: 0 0 16px;
+  }
+
+  .lede {
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.05rem;
+  }
+
+  .dates {
+    margin: 18px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .summary {
+    margin: 32px 0 0;
+    padding: 22px 24px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--oxblood);
+    border-radius: 4px 14px 14px 4px;
+    box-shadow: 0 10px 30px var(--shadow);
+  }
+
+  .summary p:last-child {
+    margin-bottom: 0;
+  }
+
+  .summary strong {
+    color: var(--oxblood-deep);
+  }
+
+  ul {
+    margin: 0 0 18px;
+    padding-left: 1.2em;
+  }
+
+  li {
+    margin: 0 0 8px;
+    padding-left: 0.2em;
+  }
+
+  li::marker {
+    color: var(--oxblood);
+  }
+
+  a {
+    color: var(--oxblood-deep);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+
+  a:hover {
+    color: var(--oxblood);
+  }
+
+  a:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  .never {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px 18px;
+    margin: 18px 0 22px;
+    padding: 20px 22px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    list-style: none;
+  }
+
+  .never li {
+    margin: 0;
+    padding: 0 0 0 22px;
+    position: relative;
+  }
+
+  .never li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.72em;
+    width: 8px;
+    height: 1px;
+    background: var(--oxblood);
+  }
+
+  .note {
+    margin: 20px 0;
+    padding: 16px 18px;
+    background: var(--soft);
+    border-radius: 12px;
+  }
+
+  .note p {
+    margin: 0;
+    font-size: 0.96rem;
+  }
+
+  footer {
+    margin-top: 52px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  footer p {
+    margin: 0 0 8px;
+  }
+
+  .contact {
+    font-size: 1.02rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      scroll-behavior: auto;
+    }
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      color: #000;
+      padding: 0;
+    }
+    .summary,
+    .never,
+    .note {
+      box-shadow: none;
+      border-color: #999;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <p class="eyebrow">Jot &amp; Keep</p>
+  <h1>Privacy Policy</h1>
+  <p class="lede">A private jar for small moments, with no account, no server and no analytics. Your moments stay on your phone, unless you choose to sync them through your own iCloud or share a file you made yourself.</p>
+  <p class="dates">Effective 25 December 2026</p>
+</header>
+
+<div class="summary">
+  <p><strong>The short version.</strong> Jot &amp; Keep stores your moments, remembered dates, moods, photos, jar names and settings on your device. There is no sign-up and no account. The app has no server of its own, and we cannot read your moments. iCloud sync, part of the optional Jot &amp; Keep Plus purchase, uses your private iCloud account, which only you and Apple control. Exports, shared images and gift files are created only when you ask for them, and they leave the app only through the share sheet or the Files app. The app collects no analytics, and we do not show ads or track you across apps or websites.</p>
+</div>
+
+<main>
+
+<h2>Who this policy is for</h2>
+<p>This policy covers the Jot &amp; Keep app for iPhone and its widgets, published by the independent developer shown as its seller on the App Store (“we”, “us”). It explains what the app stores, where that information goes, and what it never does. It applies to version 1.4 and later unless a later version publishes a different policy.</p>
+
+<h2>What the app stores on your device</h2>
+<p>Everything you write or add is stored locally in the app’s own database. This includes:</p>
+<ul>
+  <li>The text of each moment, up to 500 characters.</li>
+  <li>The mood you choose for a moment, if you choose one.</li>
+  <li>The question a moment answered, and the date and time the moment was saved.</li>
+  <li>An optional remembered date for when the moment happened, and whether that date is exact day, year or unknown (older or imported records may carry a month-precision date, which is preserved and displayed).</li>
+  <li>A photo you attach to a moment, and a small thumbnail of that photo for the My memories list.</li>
+  <li>The names of your jars and each jar’s style and skin, and whether a moment arrived in a gift file.</li>
+  <li>Your settings: reminder switches, time, routine preset, surprise window, notification name preference, interests, jar style and skin, sound and haptics, widget content and privacy choices, your free-skin choice if used, and whether you have seen one-time cards such as the first memory return, book-ready card and Jot &amp; Keep Plus offer.</li>
+  <li>Optional names you add under “People you’re thankful for” (up to 8, people or pets) and whether each is marked “Someone I miss”, stored only on this device — never in backups, gifts, the widget, iCloud or logs. Removing a name removes it from prompts and pending notifications at once.</li>
+  <li>A small local retry queue for replies typed from a notification when the phone is locked or the database cannot be opened, cleared automatically once the reply is saved.</li>
+  <li>A small snapshot used by the Home Screen and Lock Screen widgets, written into a shared container on your device.</li>
+  <li>Draft text for a moment you started and did not save, kept until the day ends.</li>
+</ul>
+<p>This information is kept inside the app’s container, which other apps cannot read. It is not sent to us.</p>
+
+<h2>Photos</h2>
+<p>Adding a photo is optional. You can choose one from your photo library or take one with the camera. The app asks for camera access only when you tap Take Photo, and uses the camera only for that one photo. Photos taken in the app are never saved to your photo library and are never sent to us.</p>
+<p>Whether a photo comes from your photo library or the camera, the app copies the image into its own storage rather than keeping a link to your photo library. It downscales the copy to about 1200 pixels on the long edge and re-encodes it. That process removes the embedded EXIF metadata, including the time, camera details and GPS location. The original photo stays in your photo library, unchanged, and the app does not keep access to it.</p>
+<p>If you add older photos as moments, the app reads the date each chosen photo was taken, on your device, to suggest when the moment happened. You can change it. Location is never read or kept.</p>
+<p>Photos that arrive inside a gift file or a backup are also re-encoded on import, so EXIF and GPS metadata from an outside file is not kept; the photo itself is preserved.</p>
+<p>The photo picker used by the app does not require permission to browse your photo library, so the app does not ask for photo access. You choose the one image the app receives.</p>
+
+<h2>iCloud sync (Jot &amp; Keep Plus)</h2>
+<p>If you unlock Jot &amp; Keep Plus and your device is signed in to iCloud, your moments and photos sync across your devices through Apple’s CloudKit. They are written to your <strong>private</strong> iCloud database. That database belongs to your iCloud account. We do not operate it, cannot sign in to it, and cannot read, export or delete what is in it.</p>
+<p>Apple processes this data under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> and the terms for iCloud. You can stop syncing, or remove the app’s iCloud data, through your device’s iCloud settings. If you never unlock Jot &amp; Keep Plus, your moments remain only on the device where you wrote them.</p>
+
+<h2>Widgets</h2>
+<p>The Home Screen and Lock Screen widgets read a small JSON snapshot written to a shared App Group container on your device. That snapshot stays on the device and is never uploaded. New installs default to count only: the snapshot keeps only the number of moments and whether you have kept one today, and contains no moment text, moods or photo thumbnails until you explicitly choose to show them in Settings. An existing choice is preserved. The snapshot of a free account likewise never contains text, moods or photo thumbnails, and moments marked “Don’t pull this one out” are never included. The snapshot file uses iOS file protection until you first unlock the phone after a reboot.</p>
+<p>Lock Screen widgets only ever show the jar, your number of moments and whether you kept one today. They never show moment text, moods, photos or questions, with or without Jot &amp; Keep Plus.</p>
+
+<h2>Notifications</h2>
+<p>Reminders are optional and off by default. You can choose a set time (with an optional routine label such as “After dinner”), one to three surprise questions inside a daily window you pick, or both. If you turn reminders on, the app asks iOS for notification permission and schedules reminders locally on your device. There is no push notification server, and no notification content is sent to us. You can turn reminders off in the app or in iOS Settings at any time.</p>
+<p>Names saved under “People you’re thankful for” are kept out of lock-screen notifications by default unless you turn on “Show names in notifications”. Notifications never include your past memory text or photos. If reminders are on and a month with 3 or more moments ends, one local notice on the 1st tells you that month’s book is ready, replacing that day’s normal reminder.</p>
+<p>Question notifications offer a text-reply action (“Answer” / “Keep”) that saves your reply locally into the active jar without opening the app. If the phone is locked and the database cannot be opened right then, the reply stays in a small protected local queue in the app container and is saved once the next time you open the app.</p>
+
+<h2>Purchases</h2>
+<p>Jot &amp; Keep Plus and individual jar skins are optional one-time in-app purchases processed by Apple through the App Store. Apple handles the payment and keeps the purchase record. The app receives only a confirmation that a purchase is valid, and stores that confirmation on your device so owned skins and Plus features stay unlocked; choosing a free skin at 10 moments stores only that skin’s name on your device. We do not receive your name, payment card, billing address or Apple ID. Apple’s handling of the transaction is governed by Apple’s Privacy Policy. “Restore Purchases” asks Apple to confirm earlier purchases; it does not create an account. Offer codes for Jot &amp; Keep Plus are redeemed in Apple’s own sheet, and we never receive the code you enter.</p>
+
+<h2>What the app never does</h2>
+<ul class="never">
+  <li>No account or sign-in</li>
+  <li>No server operated by us</li>
+  <li>No analytics or usage tracking</li>
+  <li>No advertising, and no ad identifiers</li>
+  <li>No tracking across other apps or websites</li>
+  <li>No third-party data SDKs</li>
+  <li>No selling or renting of personal information</li>
+  <li>No access to contacts, location or the microphone</li>
+</ul>
+<p>The app does not ask for your name, email address, phone number or date of birth. It does not build a profile of you. It does not send your moment text, remembered dates, moods or photos anywhere except to your own iCloud account if you enable sync.</p>
+
+<h2>Sharing a moment, a jar, a recap or a count</h2>
+<p>You can share a single moment as an image card, share the filled jar as an image, share a recap of a stretch of moments, or share a card with only the count. The classic card, the jar image and the count card are free. Two extra card designs, quiet paper and poster, are part of Jot &amp; Keep Plus. All of these happen only when you tap Share. The image is passed to the iOS share sheet, and you decide where it goes. The app does not upload it anywhere itself.</p>
+<p>The small “Jot &amp; Keep” wordmark is included by default and can be turned off in any share preview or in Settings. Before any share image reaches the iOS share sheet from the Jar tab, a pulled card or a recap, the app shows the image and a plain-language list of what it contains, and waits for you to tap “Share this image”. A moment you marked “Don’t pull this one out” is left out of pulls, jar images, recap counts and recap shares, scrapbooks, the 50-moment milestone collage, gift files and widget text/photos, while staying in your jar, My memories, text export and full backup.</p>
+
+<h2>Export, backups and printable keepsakes</h2>
+<p>Settings lets you export a readable text file of the jar you are viewing, or a JSON backup of every jar (all moments with their dates, moods, questions, flags and photos, plus your jar list). The text file lists the date, the moment, the mood and the question; it notes that a photo exists rather than embedding it. The JSON backup includes the photo files, is written one moment at a time to a temporary file on your device (removed after the share sheet closes), re-encodes photos on restore to strip EXIF and GPS, and adds only moments not already on the device. Both files are written on your device and handed to the iOS share sheet or the Files app, and only when you ask.</p>
+<p>You can open a scrapbook of a month or year on your device and read its cover and first three pages for free. With Jot &amp; Keep Plus you can open the whole book and export a page as an image or the whole book as a PDF, with or without photos. Scrapbooks and their exports are generated on your device and handed to the iOS share sheet or Files app only when you share them. “Leave out of this book” choices and first-open pour flags are stored locally on your device. Moments marked “Don’t pull this one out” are never in a scrapbook.</p>
+<p>Once a file has left the app, it is a file like any other. Where it goes, who can open it, and how long it is kept are decided by you and by the app you sent it to, not by us.</p>
+
+<h2>Gift a jar</h2>
+<p>A gift jar is a private file, not a link and not a message sent through us. You choose the moments to include, choose whether photos are included, and add an optional note. The app writes those moments into a private Jot &amp; Keep gift file (.jotgift) on your device and hands it to the iOS share sheet. There is no account, no server, and no public address for the gift.</p>
+<p>When someone taps that file on an iPhone with Jot &amp; Keep installed (or opens an older .json gift file in the app), they see a preview of every moment and your note before anything is imported, and nothing is added until they tap “Add to my jar”. Moments marked “Don’t pull this one out” are never included in a gift file. Imported moments are stored on the recipient’s device (and in their own private iCloud if they use Jot &amp; Keep Plus); imported photos are re-encoded so EXIF and GPS metadata from the sender’s original is not kept. We never receive the file.</p>
+
+<h2>Backups</h2>
+<p>Your device may include app data in an iCloud or computer backup, depending on your backup settings. Those backups are controlled by you and Apple, not by us. If you delete the app, its local data is removed from the device; existing backups may retain a copy until they expire under Apple’s backup policy.</p>
+
+<h2>Children’s privacy</h2>
+<p>Jot &amp; Keep is rated 4+ and is suitable for a general audience, but it is not designed for or directed at children under 13. Because there is no account and no data collection by us, we do not knowingly collect personal information from children. A child using the app stores moments only on the device, or in the family’s private iCloud if Jot &amp; Keep Plus is on. If you believe a child has sent us personal information, contact us and we will help. The app itself gives no way to send us anything.</p>
+
+<h2>Your choices and control</h2>
+<ul>
+  <li><strong>Edit or delete a moment.</strong> Use My memories in the app. Deleting is confirmed with “Let this one go?” and a short undo window, then the moment and its photo are removed from the device.</li>
+  <li><strong>Remove everything on the device.</strong> Delete the app. iOS removes its container, including moments, photos, jar names and settings.</li>
+  <li><strong>Remove synced data.</strong> Use your device’s iCloud storage settings to delete the app’s data, or turn off iCloud sync for the app.</li>
+  <li><strong>Turn off reminders.</strong> Use the toggle in Settings or iOS Settings → Notifications → Jot &amp; Keep.</li>
+  <li><strong>Keep a moment out of the shake.</strong> Mark it “Don’t pull this one out”. It stays in your jar, My memories, text export and full backup, and is left out of pulls, recap counts and shares, scrapbooks, jar images, the 50-moment milestone collage, gift files and widget text/photos.</li>
+</ul>
+
+<h2>Data retention</h2>
+<p>We retain nothing, because we receive nothing. Data on your device stays until you delete it or delete the app. Data in your private iCloud remains under your control and Apple’s retention rules until you remove it.</p>
+
+<h2>Changes to this policy</h2>
+<p>If a future version of the app changes how data is handled, this page will be updated before that version is released, and the effective date at the top will change. Material changes will also be described in the app’s release notes. Continuing to use the app after an update means the current policy applies.</p>
+
+<h2>If you email us</h2>
+<p>If you write to our support address, we receive your email address and whatever you choose to include. We use it only to answer you, and we delete it when you ask. Please do not send private moments, backups or gift files.</p>
+
+<h2>This website</h2>
+<p>These pages are hosted on GitHub Pages. We add no cookies, analytics or trackers to them. GitHub may log visitors’ IP addresses for security, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+
+<h2>Contact</h2>
+<p class="contact">Questions about this policy or the app’s data handling:<br>
+Email: <a href="mailto:krutarthmajithia1993@gmail.com">krutarthmajithia1993@gmail.com</a><br>
+Help: <a href="support.html">Jot &amp; Keep support</a></p>
+<p>We aim to reply within five working days.</p>
+
+</main>
+
+<footer>
+  <p>Jot &amp; Keep · Privacy Policy · Effective 25 December 2026</p>
+  <p><a href="index.html">Jot &amp; Keep</a> · <a href="support.html">Support</a></p>
+</footer>
+
+</div>
+</body>
+</html>
