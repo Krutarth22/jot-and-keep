@@ -21,424 +21,297 @@
 <meta name="twitter:description" content="A one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.">
 <meta name="twitter:image" content="https://krutarth22.github.io/jot-and-keep/share.png">
 <meta name="twitter:image:alt" content="The small things are the first to go. A warm glass jar holding small folded notes and two polaroid photos.">
-<!--
-  Launch day: uncomment the line below and replace YOUR_APP_ID with the real
-  numeric App Store ID from App Store Connect (Apps -> Jot & Keep -> App Information).
-  <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID">
--->
-<title>Jot &amp; Keep — a one-line gratitude journal</title>
+<title>Jot &amp; Keep — A one-line gratitude journal for iPhone</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Jot & Keep",
+  "operatingSystem": "iOS 17.0 or later",
+  "applicationCategory": "LifestyleApplication",
+  "description": "A one-line gratitude journal for iPhone. Shake your phone to bring back a memory or read your year as a scrapbook.",
+  "url": "https://krutarth22.github.io/jot-and-keep/",
+  "image": "https://krutarth22.github.io/jot-and-keep/share.png"
+}
+</script>
 <style>
+:root {
+  --paper: #fbf6ed;
+  --wash: #f3ebde;
+  --ink: #30241e;
+  --muted: #66574c;
+  --wine: #812c40;
+  --rule: #ded0be;
+  --glow: #f0d9b9;
+  --serif: Georgia, "Times New Roman", serif;
+  --shadow: 0 2px 4px #43210e22, 0 14px 30px -6px #45220c38;
+}
+@media (prefers-color-scheme: dark) {
   :root {
-    --bone: #fbf6ed;
-    --bone-deep: #f3ebde;
-    --paper: #fffdf8;
-    --ink: #251f1b;
-    --muted: #64584d;
-    --oxblood: #963e2f;
-    --oxblood-deep: #65261d;
-    --rule: #e0d3c1;
-    --soft: #edd9cb;
-    --focus: #1f5f8b;
-    --shadow: rgba(101, 38, 29, 0.08);
+    --paper: #211b18;
+    --wash: #2a221e;
+    --ink: #fcf1e1;
+    --muted: #d4c4b6;
+    --wine: #f1a79e;
+    --rule: #524038;
+    --glow: #573c30;
+    --shadow: 0 10px 26px #10080588;
   }
-
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bone: #221c18;
-      --bone-deep: #1a1512;
-      --paper: #2a2320;
-      --ink: #f4ece0;
-      --muted: #c9bcac;
-      --oxblood: #e6a58f;
-      --oxblood-deep: #f0c0af;
-      --rule: #493d35;
-      --soft: #4a322a;
-      --focus: #9ec8e6;
-      --shadow: rgba(0, 0, 0, 0.35);
-    }
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  html {
-    background: var(--bone-deep);
-  }
-
-  body {
-    margin: 0;
-    padding: 0 20px 80px;
-    background:
-      linear-gradient(180deg, var(--bone) 0%, var(--bone-deep) 100%);
-    color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
-
-  .page {
-    max-width: 720px;
-    margin: 0 auto;
-  }
-
-  header {
-    padding: 56px 0 28px;
-    border-bottom: 1px solid var(--rule);
-  }
-
-  .eyebrow {
-    margin: 0 0 14px;
-    color: var(--oxblood);
-    font-size: 0.72rem;
-    font-weight: 650;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-  }
-
-  h1,
-  h2,
-  h3 {
-    font-family: ui-serif, Georgia, "Times New Roman", Times, serif;
-    color: var(--ink);
-    font-weight: 600;
-    text-wrap: balance;
-  }
-
-  h1 {
-    margin: 0 0 12px;
-    font-size: clamp(2rem, 7vw, 2.7rem);
-    line-height: 1.12;
-    letter-spacing: -0.015em;
-  }
-
-  h2 {
-    margin: 44px 0 12px;
-    font-size: clamp(1.35rem, 4.4vw, 1.6rem);
-    line-height: 1.25;
-  }
-
-  h3 {
-    margin: 28px 0 8px;
-    font-size: 1.1rem;
-    line-height: 1.3;
-  }
-
-  p {
-    margin: 0 0 16px;
-  }
-
-  .lede {
-    margin: 0;
-    color: var(--muted);
-    font-size: 1.05rem;
-  }
-
-  .dates {
-    margin: 18px 0 0;
-    color: var(--muted);
-    font-size: 0.9rem;
-  }
-
-  .summary {
-    margin: 32px 0 0;
-    padding: 22px 24px;
-    background: var(--paper);
-    border: 1px solid var(--rule);
-    border-left: 4px solid var(--oxblood);
-    border-radius: 4px 14px 14px 4px;
-    box-shadow: 0 10px 30px var(--shadow);
-  }
-
-  .summary p:last-child {
-    margin-bottom: 0;
-  }
-
-  .summary strong {
-    color: var(--oxblood-deep);
-  }
-
-  ul {
-    margin: 0 0 18px;
-    padding-left: 1.2em;
-  }
-
-  li {
-    margin: 0 0 8px;
-    padding-left: 0.2em;
-  }
-
-  li::marker {
-    color: var(--oxblood);
-  }
-
-  a {
-    color: var(--oxblood-deep);
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.18em;
-  }
-
-  a:hover {
-    color: var(--oxblood);
-  }
-
-  a:focus-visible,
-  summary:focus-visible {
-    outline: 3px solid var(--focus);
-    outline-offset: 3px;
-    border-radius: 3px;
-  }
-
-  .never {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 10px 18px;
-    margin: 18px 0 22px;
-    padding: 20px 22px;
-    background: var(--paper);
-    border: 1px solid var(--rule);
-    border-radius: 14px;
-    list-style: none;
-  }
-
-  .never li {
-    margin: 0;
-    padding: 0 0 0 22px;
-    position: relative;
-  }
-
-  .never li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0.72em;
-    width: 8px;
-    height: 1px;
-    background: var(--oxblood);
-  }
-
-  .note {
-    margin: 20px 0;
-    padding: 16px 18px;
-    background: var(--soft);
-    border-radius: 12px;
-  }
-
-  .note p {
-    margin: 0;
-    font-size: 0.96rem;
-  }
-
-  footer {
-    margin-top: 52px;
-    padding-top: 24px;
-    border-top: 1px solid var(--rule);
-    color: var(--muted);
-    font-size: 0.9rem;
-  }
-
-  footer p {
-    margin: 0 0 8px;
-  }
-
-  .contact {
-    font-size: 1.02rem;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    * {
-      scroll-behavior: auto;
-    }
-  }
-
-  @media print {
-    body {
-      background: #fff;
-      color: #000;
-      padding: 0;
-    }
-    .summary,
-    .never,
-    .note {
-      box-shadow: none;
-      border-color: #999;
-    }
-  }
-  .shot {
-    display: block;
-    width: min(330px, 100%);
-    max-width: 100%;
-    height: auto;
-    margin: 28px auto 0;
-    border: 1px solid var(--rule);
-    border-radius: 34px;
-    box-shadow: 0 10px 30px var(--shadow);
-  }
-
-  .hero-media {
-    margin: 36px auto 0;
-    width: min(330px, 100%);
-  }
-
-  .hero-frame {
-    overflow: hidden;
-    background: var(--paper);
-    border: 1px solid var(--rule);
-    border-radius: 34px;
-    box-shadow: 0 10px 30px var(--shadow);
-  }
-
-  .hero-video {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 330 / 717;
-    object-fit: cover;
-    background: var(--paper);
-    border: 0;
-  }
-
-  .media-caption {
-    margin: 12px 0 0;
-    color: var(--muted);
-    font-size: 0.9rem;
-    line-height: 1.45;
-    text-align: center;
-    text-wrap: balance;
-  }
-
-  .cta-row {
-    margin: 22px 0 0;
-  }
-
-  .coming-soon {
-    margin: 0;
-    color: var(--muted);
-    font-size: 0.95rem;
-    font-weight: 500;
-  }
-
-  .cta-button {
-    display: inline-block;
-    max-width: 100%;
-    padding: 12px 22px;
-    background: var(--oxblood-deep);
-    color: var(--paper);
-    border: 1px solid var(--oxblood-deep);
-    border-radius: 999px;
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.3;
-    text-decoration: none;
-    text-align: center;
-  }
-
-  .cta-button:hover {
-    background: var(--oxblood);
-    border-color: var(--oxblood);
-    color: var(--paper);
-  }
-
-  .cta-button:focus-visible {
-    outline: 3px solid var(--focus);
-    outline-offset: 3px;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    .cta-button {
-      background: var(--oxblood);
-      border-color: var(--oxblood);
-      color: var(--bone-deep);
-    }
-
-    .cta-button:hover {
-      background: var(--oxblood-deep);
-      border-color: var(--oxblood-deep);
-      color: var(--bone-deep);
-    }
-  }
+}
+* { box-sizing: border-box }
+body {
+  container-type: inline-size;
+  background: var(--paper);
+  color: var(--ink);
+  margin: 0;
+  font: 1.06rem/1.56 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow-wrap: anywhere;
+}
+header, section, footer { width: min(88%, 1130px); margin: auto }
+header, nav, footer, .brand { display: flex; align-items: center; flex-wrap: wrap }
+header, footer { justify-content: space-between; gap: 1rem; padding: 24px 0 }
+header { border-bottom: 1px solid var(--rule) }
+.brand { gap: 10px; font: bold 1.5rem var(--serif); letter-spacing: -.045em }
+.brand svg { width: 32px; color: var(--wine) }
+nav { gap: 1.6rem; font-size: .94rem }
+a { color: var(--wine); text-underline-offset: .25em }
+nav a { color: inherit; text-decoration: none }
+nav a:hover { text-decoration: underline }
+:focus-visible { outline: 3px solid var(--wine); outline-offset: 5px }
+h1, h2, p { margin: 0 }
+h1, h2 { font: 400 2.4rem/1.1 var(--serif); letter-spacing: -.045em; text-wrap: balance }
+p { color: var(--muted); text-wrap: pretty }
+h2 + p { margin-top: .8rem }
+.hero {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  align-items: center;
+  padding: clamp(40px,5vw,72px) 0;
+}
+h1 { font-size: clamp(3rem, 6.05vw, 5.25rem); line-height: 1.02 }
+em { color: var(--wine) }
+.intro p { width: 92%; max-width: 23em; font-size: 1.22rem; margin: 1.5rem 0 1.9rem }
+.soon { color: var(--wine); font-weight: 600; display: inline-block }
+.scene {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1;
+  width: 100%;
+  background: radial-gradient(ellipse closest-side, var(--glow), transparent 100%);
+}
+.scene img, .phone, .slip { position: absolute; box-shadow: var(--shadow) }
+.book { width: 52%; top: 15%; right: 1%; transform: rotate(11deg); border-radius: 2% }
+.phone {
+  width: 45%; top: 1.5%; left: 25%;
+  padding: 1.2%;
+  background: #201d1b;
+  border-radius: 16% / 8%;
+  box-shadow: inset 0 0 0 2px #81776c, 0 1px 2px #251f1b, 0 24px 36px -8px #31160955;
+}
+video { display: block; width: 100%; height: auto; border-radius: 14% / 6.5% }
+.moon { left: -2%; bottom: 36%; width: 28%; transform: rotate(-12deg) }
+.slip {
+  width: 15%; aspect-ratio: 1.65;
+  background: linear-gradient(145deg,#d6dbc4 75%,#b1bca0 76%,#d6dbc4);
+  top: 79%; left: 9%; transform: rotate(16deg);
+}
+.slip:last-of-type { top: 79%; left: 76%; transform: rotate(-16deg); background: linear-gradient(30deg,#e7b7a1 24%,#f5ceb6 25%,#ffead4) }
+button {
+  display: grid; place-items: center; cursor: pointer;
+  position: absolute; right: 0; bottom: 0;
+  border-radius: 50%; width: 44px; height: 44px;
+  background: var(--paper); border: 1px solid var(--rule); color: var(--wine);
+}
+button:hover { border-color: currentColor }
+button[hidden], .pause, .playing .play { display: none }
+.playing .pause { display: block }
+.wash { background: var(--wash) }
+.steps, .plans { display: grid; gap: 5%; grid-template-columns: repeat(3,1fr); padding: 76px 0 }
+.steps h2 { font-size: 2rem }
+.label {
+  display: block; margin-bottom: .75rem; color: var(--wine);
+  font: 650 .77rem/1.5 -apple-system, sans-serif;
+  text-transform: uppercase; letter-spacing: .15em;
+}
+.picture { display: grid; place-items: center; aspect-ratio: 1; margin-bottom: 36px }
+.picture img { width: 86%; box-shadow: var(--shadow); transform: rotate(-4deg) }
+article:first-child img { width: 98%; border-radius: 6px }
+article:nth-child(2) img { transform: rotate(4deg) }
+article:last-child img { width: 77%; border-radius: 2% }
+.gift, .plans, .faq { max-width: 920px }
+.gift { display: grid; grid-template-columns: 40% 1fr; gap: 7%; align-items: center; padding: 66px 0 }
+.gift img { width: min(100%, 245px); margin: auto; filter: drop-shadow(0 10px 10px #40231424) }
+.gift h2:nth-of-type(2) { font-size: 1.65rem; margin-top: 2rem }
+.plans { grid-template-columns: 1fr 1fr; gap: 10% }
+.faq { padding: 80px 0 }
+.faq h2 { margin-bottom: 2rem }
+details { border-top: 1px solid var(--rule) }
+details:last-child { border-bottom: 1px solid var(--rule) }
+summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 18px 0; cursor: pointer; font: 1.32rem/1.35 var(--serif) }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; color: var(--wine); font: 1.6rem var(--serif) }
+details[open] summary::after { content: "−" }
+details p { padding-bottom: 22px; max-width: 38em }
+.close { text-align: center; padding: 64px 0 }
+.close h2 { font-size: 3.2rem }
+.close p { margin: .5rem 0 1.4rem }
+footer { font-size: .95rem }
+@media (max-width: 60rem) {
+  .steps { gap: 3% }
+  .steps h2 { font-size: 1.65rem }
+  .intro p { font-size: 1.1rem }
+}
+@container (max-width: 46rem) {
+  header, footer { padding: 18px 0 }
+  nav { gap: 1rem }
+  header nav a:first-child { display: none }
+  .brand { font-size: 1.25rem; gap: 6px }
+  .brand svg { width: 26px }
+  .hero, .steps, .gift, .plans { grid-template-columns: 100%; gap: 44px }
+  .hero { text-align: center; gap: 32px; padding: 36px 0 }
+  h1 { font-size: clamp(2.4rem, 12vw, 4rem) }
+  .intro p { margin: 1rem auto 1.25rem; width: 100%; text-wrap: balance }
+  .scene { max-width: 430px; margin: auto }
+  .steps, .gift, .plans, .faq, .close { max-width: 440px; padding: 48px 0 }
+  .steps h2, h2 { font-size: 2rem }
+  .picture { margin: auto auto 24px; max-width: 320px }
+  .gift { gap: 22px }
+  article:first-child .picture { aspect-ratio: 1.4 }
+  .gift img { max-width: 190px }
+}
 </style>
 </head>
 <body>
-<div class="page">
-
 <header>
-  <p class="eyebrow">Jot &amp; Keep</p>
-  <h1>The small things are the first to go.</h1>
-  <p class="lede">Jot &amp; Keep is a one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.</p>
-  <div class="cta-row">
-    <p class="coming-soon">Coming soon to the App Store.</p>
-    <!--
-      Launch day: remove the "Coming soon" paragraph above, uncomment the link
-      below, and replace the href with your real App Store campaign link
-      (for example, the site-home link from App Store Connect Analytics).
-      <a class="cta-button" href="https://apps.apple.com/app/apple-store/idYOUR_APP_ID?pt=YOUR_PROVIDER_TOKEN&amp;ct=site-home&amp;mt=8">Download for iPhone</a>
-    -->
+  <div class="brand">
+    <svg viewBox="0 0 34 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7">
+      <rect x="8" y="2" width="18" height="5" rx="1.5" fill="currentColor"/>
+      <path d="M9 7v4L4 15q-2 1-2 5v13q0 5 5 5h20q5 0 5-5V20q0-4-2-5l-5-4V7Z"/>
+      <path d="m7 25 9-3 2 7-9 3zM18 27l3-7 7 3-3 7z" fill="currentColor"/>
+    </svg>
+    Jot &amp; Keep
   </div>
+  <nav aria-label="Main"><a href="#moments">How it works</a><a href="#plus">Plus</a><a href="#faq">FAQ</a></nav>
 </header>
-
 <main>
-<figure class="hero-media">
-  <div class="hero-frame">
-    <video
-      class="hero-video"
-      src="shake.mp4"
-      poster="shake-poster.jpg"
-      width="330"
-      height="717"
-      muted
-      loop
-      playsinline
-      preload="metadata"
-      aria-label="Short demonstration of Jot &amp; Keep: a phone shakes and an older memory card rises out of the glass jar."
-    >
-      <img class="shot" src="jar.png" width="330" height="717" alt="The Jot &amp; Keep home screen: a glass jar holding 280 small folded notes, above today’s question.">
-      <p class="media-caption">Your browser cannot play this video. Jot &amp; Keep holds your notes in a glass jar and brings an older one back when you shake your phone.</p>
-    </video>
+  <section class="hero">
+    <div class="intro">
+      <h1>The <em>small things</em> are the first to go.</h1>
+      <p>Jot &amp; Keep is a one-line gratitude journal for iPhone that brings back a memory with a shake.</p>
+      <span class="soon">Coming soon to the App Store.</span>
+    </div>
+    <div class="scene">
+      <i class="slip"></i>
+      <img class="book" src="year.webp" alt="">
+      <div class="phone">
+        <video muted playsinline preload="none" width="660" height="1434" poster="jar.webp" src="shake.mp4"
+          aria-label="A shake brings a sunset photo and the line ‘We stayed until the cold won’ out of the jar."></video>
+      </div>
+      <img class="moon" src="moon.webp" alt="">
+      <i class="slip"></i>
+      <button hidden type="button" aria-label="Play shake demonstration">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true">
+          <path class="play" d="M4 2v14l12-7z"/>
+          <path class="pause" d="M3 2h4v14H3zm8 0h4v14h-4z"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+  <div class="wash">
+    <section id="moments" class="steps" aria-label="How it works">
+      <article>
+        <div class="picture"><img src="line.webp" alt="The scan came back clear. We got ice cream."></div>
+        <h2><span class="label">01</span>Write one line</h2>
+        <p>Answer today’s question or start with your own words. Add a photo if you like.</p>
+      </article>
+      <article>
+        <div class="picture"><img src="moon.webp" alt="A photo of moonlight on water with the note ‘Saw the moon on the way back.’"></div>
+        <h2><span class="label">02</span>Shake one back out</h2>
+        <p>Shake your iPhone or tap the jar to see what you wrote and when.</p>
+      </article>
+      <article>
+        <div class="picture"><img src="year.webp" alt="A scrapbook page for December 1 with a sunset and the line ‘We stayed until the cold won.’"></div>
+        <h2><span class="label">03</span>Turn your year into a book</h2>
+        <p>Flip through your words and photos, laid out for you by month or year.</p>
+      </article>
+    </section>
   </div>
-  <figcaption class="media-caption">One shake, and a memory comes back.</figcaption>
-</figure>
-<script>
-  // Plays silently on its own, unless the visitor has asked for less motion.
-  // The controls only appear if it cannot play by itself. A tap, Space or Enter pauses it.
-  (function () {
-    var video = document.querySelector(".hero-video");
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { video.controls = true; return; }
-    function toggle() { if (video.paused) { video.play(); } else { video.pause(); } }
-    video.play().then(function () {
-      video.tabIndex = 0;
-      video.addEventListener("click", toggle);
-      video.addEventListener("keydown", function (event) {
-        if (event.key === " " || event.key === "Enter") { event.preventDefault(); toggle(); }
-      });
-    }).catch(function () { video.controls = true; });
-  })();
-</script>
-
-<h2>One line is enough</h2>
-<p>A question waits above the page if you want it. Add a photo or a mood, or just a few words. If you miss a day, nothing happens. There are no streaks.</p>
-<img class="shot" src="jar.png" width="330" height="717" alt="The Jot &amp; Keep home screen: a glass jar holding 280 small folded notes, above today’s question.">
-
-<h2>Shake your phone. Get a memory back.</h2>
-<p>On a harder day, shake your phone and the jar gives you one of your own moments, with the day it happened.</p>
-
-<h2>Turn your year into a book</h2>
-<p>Your moments and photos are laid out as a small scrapbook, for each month and for the whole year. The cover and first three pages are free to read, along with a small first book at seven moments. You can share any page you can open as an image.</p>
-<img class="shot" src="book.jpg" width="330" height="717" loading="lazy" alt="A page from the 2026 scrapbook in Jot &amp; Keep: a sunset photo above the line “We stayed until the cold won.” and the date Tuesday, December 1.">
-
-<h2>Give someone a few of yours</h2>
-<p>Choose a handful of moments, add an optional note or photos, and send them as a file through Messages, AirDrop or Mail. It goes straight to them, never to us. They open it in the free iPhone app, read every moment first, and choose whether to keep them in their own jar.</p>
-
-<h2>Private by default</h2>
-<p>No account, no ads and no tracking. Your moments stay on your phone, or in your own iCloud if you choose Jot &amp; Keep Plus.</p>
+  <section class="gift">
+    <img src="gift.webp" loading="lazy" alt="A jar of notes tied with a pink ribbon and a blossom.">
+    <div>
+      <h2>Give someone a jar</h2>
+      <p>Choose a few memories, add a note and send them as a file. Your friend can read them in the free app before deciding whether to keep them.</p>
+      <h2>What stays private?</h2>
+      <p>Your journal stays on your iPhone unless you share a file or sync with your own iCloud. No account, no ads, no tracking.</p>
+    </div>
+  </section>
+  <div class="wash">
+    <section class="plans" id="plus" aria-label="Free and Plus">
+      <div>
+        <h2>Free to download</h2>
+        <p>Keep as many moments as you like, shake them back out and save your first eight photos. You get a small book after seven moments and the first three pages of each monthly and yearly book.</p>
+      </div>
+      <div>
+        <h2>Jot &amp; Keep Plus</h2>
+        <p>One payment, no subscription. Get every page, whole books as PDFs, unlimited photos, more jars, all jar skins and private iCloud sync.</p>
+      </div>
+    </section>
+  </div>
+  <section class="faq" id="faq">
+    <h2>Questions</h2>
+    <details><summary>What if I miss a day?</summary>
+      <p>Nothing happens. There are no streaks. You can save several moments in a day, or write about something from years ago.</p>
+    </details>
+    <details><summary>Where are my memories kept?</summary>
+      <p>On your iPhone. With Plus, you can also sync moments and photos through your private iCloud account. We can’t read them.</p>
+    </details>
+    <details><summary>Can I get my memories out?</summary>
+      <p>Yes. You can export a jar as text or make a full backup of all your jars, including photos, and restore it later. Both are free.</p>
+    </details>
+    <details><summary>Do I need a subscription?</summary>
+      <p>No. Plus is an optional one-time purchase. You can also buy individual jar skins separately.</p>
+    </details>
+    <details><summary>Is there an iPad version?</summary>
+      <p>Jot &amp; Keep is designed for iPhone only and requires iOS 17 or later.</p>
+    </details>
+  </section>
+  <div class="wash">
+    <section class="close">
+      <h2>Jot <em>&amp;</em> Keep</h2>
+      <p>A one-line gratitude journal for iPhone.</p>
+      <span class="soon">Coming soon to the App Store.</span>
+    </section>
+  </div>
 </main>
-
 <footer>
-  <p><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a></p>
+  <span>Jot &amp; Keep</span>
+  <nav aria-label="Help"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
 </footer>
-
-</div>
+<script>
+  const clip = document.querySelector('video');
+  const button = document.querySelector('button');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  function update() {
+    button.classList.toggle('playing', !clip.paused);
+    button.setAttribute('aria-label', (clip.paused ? 'Play' : 'Pause') + ' shake demonstration');
+  }
+  function play() {
+    clip.play().catch(update);
+  }
+  const start = motion.matches ? null : setTimeout(play, 1200);
+  button.hidden = false;
+  button.onclick = () => {
+    clearTimeout(start);
+    if (clip.paused) play();
+    else clip.pause();
+  };
+  clip.onplay = clip.onpause = update;
+  clip.onended = () => { clip.currentTime = 0; };
+  clip.onerror = () => { button.hidden = true; };
+  motion.onchange = () => {
+    clearTimeout(start);
+    if (motion.matches) clip.pause();
+  };
+</script>
 </body>
 </html>
