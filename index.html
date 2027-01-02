@@ -89,7 +89,6 @@ h2 + p { margin-top: .8rem }
   padding: clamp(40px,5vw,72px) 0;
 }
 h1 { font-size: clamp(3rem, 6.05vw, 5.25rem); line-height: 1.02 }
-em { color: var(--wine) }
 .intro p { width: 92%; max-width: 23em; font-size: 1.22rem; margin: 1.5rem 0 1.9rem }
 .soon { color: var(--wine); font-weight: 600; display: inline-block }
 .scene {
@@ -128,11 +127,6 @@ button[hidden], .pause, .playing .play { display: none }
 .wash { background: var(--wash) }
 .steps, .plans { display: grid; gap: 5%; grid-template-columns: repeat(3,1fr); padding: 76px 0 }
 .steps h2 { font-size: 2rem }
-.label {
-  display: block; margin-bottom: .75rem; color: var(--wine);
-  font: 650 .77rem/1.5 -apple-system, sans-serif;
-  text-transform: uppercase; letter-spacing: .15em;
-}
 .picture { display: grid; place-items: center; aspect-ratio: 1; margin-bottom: 36px }
 .picture img { width: 86%; box-shadow: var(--shadow); transform: rotate(-4deg) }
 article:first-child img { width: 98%; border-radius: 6px }
@@ -196,7 +190,7 @@ footer { font-size: .95rem }
 <main>
   <section class="hero">
     <div class="intro">
-      <h1>The <em>small things</em> are the first to go.</h1>
+      <h1>The small things are the first to go.</h1>
       <p>Jot &amp; Keep is a one-line gratitude journal for iPhone that brings back a memory with a shake.</p>
       <span class="soon">Coming soon to the App Store.</span>
     </div>
@@ -221,17 +215,17 @@ footer { font-size: .95rem }
     <section id="moments" class="steps" aria-label="How it works">
       <article>
         <div class="picture"><img src="line.webp" alt="The scan came back clear. We got ice cream."></div>
-        <h2><span class="label">01</span>Write one line</h2>
+        <h2>Write one line</h2>
         <p>Answer today’s question or start with your own words. Add a photo if you like.</p>
       </article>
       <article>
         <div class="picture"><img src="moon.webp" alt="A photo of moonlight on water with the note ‘Saw the moon on the way back.’"></div>
-        <h2><span class="label">02</span>Shake one back out</h2>
+        <h2>Shake one back out</h2>
         <p>Shake your iPhone or tap the jar to see what you wrote and when.</p>
       </article>
       <article>
         <div class="picture"><img src="year.webp" alt="A scrapbook page for December 1 with a sunset and the line ‘We stayed until the cold won.’"></div>
-        <h2><span class="label">03</span>Turn your year into a book</h2>
+        <h2>Turn your year into a book</h2>
         <p>Flip through your words and photos, laid out for you by month or year.</p>
       </article>
     </section>
@@ -277,7 +271,7 @@ footer { font-size: .95rem }
   </section>
   <div class="wash">
     <section class="close">
-      <h2>Jot <em>&amp;</em> Keep</h2>
+      <h2>Jot &amp; Keep</h2>
       <p>A one-line gratitude journal for iPhone.</p>
       <span class="soon">Coming soon to the App Store.</span>
     </section>
