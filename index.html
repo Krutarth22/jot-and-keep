@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="A one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.">
+<meta name="description" content="A gratitude journal for iPhone. Write one line, drop it in the jar, and shake your iPhone to get one back.">
 <link rel="canonical" href="https://krutarth22.github.io/jot-and-keep/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Jot &amp; Keep">
-<meta property="og:title" content="Jot &amp; Keep — The small things are the first to go.">
-<meta property="og:description" content="A one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.">
+<meta property="og:title" content="The small things are the first to go. Jot &amp; Keep for iPhone">
+<meta property="og:description" content="A gratitude journal for iPhone. Write one line, drop it in the jar, and shake your iPhone to get one back.">
 <meta property="og:url" content="https://krutarth22.github.io/jot-and-keep/">
 <meta property="og:image" content="https://krutarth22.github.io/jot-and-keep/share.png">
 <meta property="og:image:type" content="image/png">
@@ -17,11 +17,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The small things are the first to go. A warm glass jar holding small folded notes and two polaroid photos.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Jot &amp; Keep — The small things are the first to go.">
-<meta name="twitter:description" content="A one-line gratitude journal for iPhone. Write a line, drop it in the jar, and shake it when you want one back.">
+<meta name="twitter:title" content="The small things are the first to go. Jot &amp; Keep for iPhone">
+<meta name="twitter:description" content="A gratitude journal for iPhone. Write one line, drop it in the jar, and shake your iPhone to get one back.">
 <meta name="twitter:image" content="https://krutarth22.github.io/jot-and-keep/share.png">
 <meta name="twitter:image:alt" content="The small things are the first to go. A warm glass jar holding small folded notes and two polaroid photos.">
-<title>Jot &amp; Keep — A one-line gratitude journal for iPhone</title>
+<title>Jot &amp; Keep, a one-line gratitude journal for iPhone</title>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,7 +42,6 @@
   --muted: #66574c;
   --wine: #812c40;
   --rule: #ded0be;
-  --glow: #f0d9b9;
   --serif: Georgia, "Times New Roman", serif;
   --shadow: 0 2px 4px #43210e22, 0 14px 30px -6px #45220c38;
 }
@@ -54,7 +53,6 @@
     --muted: #d4c4b6;
     --wine: #f1a79e;
     --rule: #524038;
-    --glow: #573c30;
     --shadow: 0 10px 26px #10080588;
   }
 }
@@ -71,7 +69,7 @@ header, section, footer { width: min(88%, 1130px); margin: auto }
 header, nav, footer, .brand { display: flex; align-items: center; flex-wrap: wrap }
 header, footer { justify-content: space-between; gap: 1rem; padding: 24px 0 }
 header { border-bottom: 1px solid var(--rule) }
-.brand { gap: 10px; font: bold 1.5rem var(--serif); letter-spacing: -.045em }
+.brand { gap: 10px; font: bold 1.5rem var(--serif); letter-spacing: -.018em }
 .brand svg { width: 32px; color: var(--wine) }
 nav { gap: 1.6rem; font-size: .94rem }
 a { color: var(--wine); text-underline-offset: .25em }
@@ -79,7 +77,7 @@ nav a { color: inherit; text-decoration: none }
 nav a:hover { text-decoration: underline }
 :focus-visible { outline: 3px solid var(--wine); outline-offset: 5px }
 h1, h2, p { margin: 0 }
-h1, h2 { font: 400 2.4rem/1.1 var(--serif); letter-spacing: -.045em; text-wrap: balance }
+h1, h2 { font: 400 2.4rem/1.1 var(--serif); letter-spacing: -.018em; text-wrap: balance }
 p { color: var(--muted); text-wrap: pretty }
 h2 + p { margin-top: .8rem }
 .hero {
@@ -88,7 +86,7 @@ h2 + p { margin-top: .8rem }
   align-items: center;
   padding: clamp(40px,5vw,72px) 0;
 }
-h1 { font-size: clamp(3rem, 6.05vw, 5.25rem); line-height: 1.02 }
+h1 { font-size: clamp(2.8rem, 4.7vw, 4.1rem); line-height: 1.08 }
 .intro p { width: 92%; max-width: 23em; font-size: 1.22rem; margin: 1.5rem 0 1.9rem }
 .soon { color: var(--wine); font-weight: 600; display: inline-block }
 .scene {
@@ -96,25 +94,17 @@ h1 { font-size: clamp(3rem, 6.05vw, 5.25rem); line-height: 1.02 }
   isolation: isolate;
   aspect-ratio: 1;
   width: 100%;
-  background: radial-gradient(ellipse closest-side, var(--glow), transparent 100%);
 }
-.scene img, .phone, .slip { position: absolute; box-shadow: var(--shadow) }
-.book { width: 52%; top: 15%; right: 1%; transform: rotate(11deg); border-radius: 2% }
+.scene img, .phone { position: absolute; box-shadow: var(--shadow) }
 .phone {
-  width: 45%; top: 1.5%; left: 25%;
+  width: 45%; top: 1.5%; left: 36%;
   padding: 1.2%;
   background: #201d1b;
   border-radius: 16% / 8%;
   box-shadow: inset 0 0 0 2px #81776c, 0 1px 2px #251f1b, 0 24px 36px -8px #31160955;
 }
 video { display: block; width: 100%; height: auto; border-radius: 14% / 6.5% }
-.moon { left: -2%; bottom: 36%; width: 28%; transform: rotate(-12deg) }
-.slip {
-  width: 15%; aspect-ratio: 1.65;
-  background: linear-gradient(145deg,#d6dbc4 75%,#b1bca0 76%,#d6dbc4);
-  top: 79%; left: 9%; transform: rotate(16deg);
-}
-.slip:last-of-type { top: 79%; left: 76%; transform: rotate(-16deg); background: linear-gradient(30deg,#e7b7a1 24%,#f5ceb6 25%,#ffead4) }
+.moon { left: 4%; bottom: 35%; width: 34%; transform: rotate(-4deg) }
 button {
   display: grid; place-items: center; cursor: pointer;
   position: absolute; right: 0; bottom: 0;
@@ -125,19 +115,18 @@ button:hover { border-color: currentColor }
 button[hidden], .pause, .playing .play { display: none }
 .playing .pause { display: block }
 .wash { background: var(--wash) }
-.steps, .plans { display: grid; gap: 5%; grid-template-columns: repeat(3,1fr); padding: 76px 0 }
+.steps, .plans { display: grid; padding: 76px 0 }
+.steps { grid-template-columns: 1.25fr 1fr; gap: 10%; align-items: end }
 .steps h2 { font-size: 2rem }
-.picture { display: grid; place-items: center; aspect-ratio: 1; margin-bottom: 36px }
-.picture img { width: 86%; box-shadow: var(--shadow); transform: rotate(-4deg) }
-article:first-child img { width: 98%; border-radius: 6px }
-article:nth-child(2) img { transform: rotate(4deg) }
-article:last-child img { width: 77%; border-radius: 2% }
+.steps img { display: block; width: 100%; height: auto; margin-bottom: 32px; border-radius: 4px; box-shadow: var(--shadow) }
+article:last-child img { width: 78% }
 .gift, .plans, .faq { max-width: 920px }
 .gift { display: grid; grid-template-columns: 40% 1fr; gap: 7%; align-items: center; padding: 66px 0 }
 .gift img { width: min(100%, 245px); margin: auto; filter: drop-shadow(0 10px 10px #40231424) }
-.gift h2:nth-of-type(2) { font-size: 1.65rem; margin-top: 2rem }
-.plans { grid-template-columns: 1fr 1fr; gap: 10% }
-.faq { padding: 80px 0 }
+.plans { grid-template-columns: 1fr 1fr; gap: 10%; border-top: 1px solid var(--rule) }
+ul { margin: 1.1rem 0 1.5rem; padding-left: 1.1em; color: var(--muted) }
+li + li { margin-top: .35rem }
+.faq { padding: 20px 0 80px }
 .faq h2 { margin-bottom: 2rem }
 details { border-top: 1px solid var(--rule) }
 details:last-child { border-bottom: 1px solid var(--rule) }
@@ -146,13 +135,8 @@ summary::-webkit-details-marker { display: none }
 summary::after { content: "+"; color: var(--wine); font: 1.6rem var(--serif) }
 details[open] summary::after { content: "−" }
 details p { padding-bottom: 22px; max-width: 38em }
-.close { text-align: center; padding: 64px 0 }
-.close h2 { font-size: 3.2rem }
-.close p { margin: .5rem 0 1.4rem }
 footer { font-size: .95rem }
 @media (max-width: 60rem) {
-  .steps { gap: 3% }
-  .steps h2 { font-size: 1.65rem }
   .intro p { font-size: 1.1rem }
 }
 @container (max-width: 46rem) {
@@ -163,14 +147,12 @@ footer { font-size: .95rem }
   .brand svg { width: 26px }
   .hero, .steps, .gift, .plans { grid-template-columns: 100%; gap: 44px }
   .hero { text-align: center; gap: 32px; padding: 36px 0 }
-  h1 { font-size: clamp(2.4rem, 12vw, 4rem) }
+  h1 { font-size: clamp(1.9rem, 10vw, 3.6rem) }
   .intro p { margin: 1rem auto 1.25rem; width: 100%; text-wrap: balance }
   .scene { max-width: 430px; margin: auto }
-  .steps, .gift, .plans, .faq, .close { max-width: 440px; padding: 48px 0 }
-  .steps h2, h2 { font-size: 2rem }
-  .picture { margin: auto auto 24px; max-width: 320px }
+  .steps, .gift, .plans, .faq { max-width: 440px; padding: 48px 0 }
+  h2 { font-size: 1.8rem }
   .gift { gap: 22px }
-  article:first-child .picture { aspect-ratio: 1.4 }
   .gift img { max-width: 190px }
 }
 </style>
@@ -191,18 +173,15 @@ footer { font-size: .95rem }
   <section class="hero">
     <div class="intro">
       <h1>The small things are the first to go.</h1>
-      <p>Jot &amp; Keep is a one-line gratitude journal for iPhone that brings back a memory with a shake.</p>
+      <p>Jot &amp; Keep is a gratitude journal for iPhone. Write one line and drop it in the jar. Shake your iPhone or tap the jar to get one back.</p>
       <span class="soon">Coming soon to the App Store.</span>
     </div>
     <div class="scene">
-      <i class="slip"></i>
-      <img class="book" src="year.webp" alt="">
       <div class="phone">
         <video muted playsinline preload="none" width="660" height="1434" poster="jar.webp" src="shake.mp4"
           aria-label="A shake brings a sunset photo and the line ‘We stayed until the cold won’ out of the jar."></video>
       </div>
       <img class="moon" src="moon.webp" alt="">
-      <i class="slip"></i>
       <button hidden type="button" aria-label="Play shake demonstration">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true">
           <path class="play" d="M4 2v14l12-7z"/>
@@ -214,19 +193,14 @@ footer { font-size: .95rem }
   <div class="wash">
     <section id="moments" class="steps" aria-label="How it works">
       <article>
-        <div class="picture"><img src="line.webp" alt="The scan came back clear. We got ice cream."></div>
+        <img src="line.webp" width="900" height="552" alt="The question ‘What did you eat or drink today that you really enjoyed?’ answered with ‘The scan came back clear. We got ice cream.’">
         <h2>Write one line</h2>
-        <p>Answer today’s question or start with your own words. Add a photo if you like.</p>
+        <p>Answer the question on the card, ask for another, or write whatever you like. You can add a photo.</p>
       </article>
       <article>
-        <div class="picture"><img src="moon.webp" alt="A photo of moonlight on water with the note ‘Saw the moon on the way back.’"></div>
-        <h2>Shake one back out</h2>
-        <p>Shake your iPhone or tap the jar to see what you wrote and when.</p>
-      </article>
-      <article>
-        <div class="picture"><img src="year.webp" alt="A scrapbook page for December 1 with a sunset and the line ‘We stayed until the cold won.’"></div>
+        <img src="year.webp" width="780" height="996" alt="A scrapbook page for December 1 with a sunset and the line ‘We stayed until the cold won.’">
         <h2>Turn your year into a book</h2>
-        <p>Flip through your words and photos, laid out for you by month or year.</p>
+        <p>Each month and each year becomes a book of your words and photos. The pages are laid out for you.</p>
       </article>
     </section>
   </div>
@@ -234,32 +208,41 @@ footer { font-size: .95rem }
     <img src="gift.webp" loading="lazy" alt="A jar of notes tied with a pink ribbon and a blossom.">
     <div>
       <h2>Give someone a jar</h2>
-      <p>Choose a few memories, add a note and send them as a file. Your friend can read them in the free app before deciding whether to keep them.</p>
-      <h2>What stays private?</h2>
-      <p>Your journal stays on your iPhone unless you share a file or sync with your own iCloud. No account, no ads, no tracking.</p>
+      <p>Choose a few moments, add a note and send them as a file. Your friend opens it in the free app and can read every moment before adding any to their own jar.</p>
     </div>
   </section>
-  <div class="wash">
-    <section class="plans" id="plus" aria-label="Free and Plus">
-      <div>
-        <h2>Free to download</h2>
-        <p>Keep as many moments as you like, shake them back out and save your first eight photos. You get a small book after seven moments and the first three pages of each monthly and yearly book.</p>
-      </div>
-      <div>
-        <h2>Jot &amp; Keep Plus</h2>
-        <p>One payment, no subscription. Get every page, whole books as PDFs, unlimited photos, more jars, all jar skins and private iCloud sync.</p>
-      </div>
-    </section>
-  </div>
+  <section class="plans" id="plus" aria-label="Free and Plus">
+    <div>
+      <h2>Free to download</h2>
+      <ul>
+        <li>As many moments as you like</li>
+        <li>Your first eight photos</li>
+        <li>A small book after seven moments</li>
+        <li>The first three pages of every monthly and yearly book</li>
+        <li>Reminders, widgets, gifts and backups</li>
+      </ul>
+      <span class="soon">Coming soon to the App Store.</span>
+    </div>
+    <div>
+      <h2>Jot &amp; Keep Plus</h2>
+      <ul>
+        <li>One payment, no subscription</li>
+        <li>Unlimited photos</li>
+        <li>Every page of every book, with PDF export</li>
+        <li>More jars and all 12 jar skins</li>
+        <li>Private iCloud sync between your iPhones</li>
+      </ul>
+    </div>
+  </section>
   <section class="faq" id="faq">
     <h2>Questions</h2>
+    <details open><summary>Where are my moments kept?</summary>
+      <p>On your iPhone. There is no account, no ads and no tracking. With Plus, you can also sync moments and photos through your private iCloud account. We can’t read them.</p>
+    </details>
     <details><summary>What if I miss a day?</summary>
       <p>Nothing happens. There are no streaks. You can save several moments in a day, or write about something from years ago.</p>
     </details>
-    <details><summary>Where are my memories kept?</summary>
-      <p>On your iPhone. With Plus, you can also sync moments and photos through your private iCloud account. We can’t read them.</p>
-    </details>
-    <details><summary>Can I get my memories out?</summary>
+    <details><summary>Can I get my moments out?</summary>
       <p>Yes. You can export a jar as text or make a full backup of all your jars, including photos, and restore it later. Both are free.</p>
     </details>
     <details><summary>Do I need a subscription?</summary>
@@ -269,13 +252,6 @@ footer { font-size: .95rem }
       <p>Jot &amp; Keep is designed for iPhone only and requires iOS 17 or later.</p>
     </details>
   </section>
-  <div class="wash">
-    <section class="close">
-      <h2>Jot &amp; Keep</h2>
-      <p>A one-line gratitude journal for iPhone.</p>
-      <span class="soon">Coming soon to the App Store.</span>
-    </section>
-  </div>
 </main>
 <footer>
   <span>Jot &amp; Keep</span>
